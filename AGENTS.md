@@ -15,6 +15,14 @@
 - Never restate what code says (versions, addresses, names, component lists); link the file or ADR.
 - Decisions go in `docs/adr/` (`write-adr` skill), recipes in `CONTRIBUTING.md`.
 
+## Plans
+
+- When asked to plan a feature or capability, use the `write-plan` skill: `docs/plans/<N>-<name>.md` for agents, `docs/diagrams/<N>-<name>.html` for humans (ADR-0004).
+- Changing a plan or its diagram means changing both, except `status`. That is always its own commit, with no other repo changes in it.
+- Only the human approves a plan. Ask; never infer it from a PR or merge.
+- Update a plan's content during the work only when the work deviates from it.
+- `status: done` means implemented: never change that plan or its diagram again. Later work gets a new plan.
+
 ## How we work
 
 - Plan anything beyond a small fix and wait for approval, then ship one thin slice per PR.
