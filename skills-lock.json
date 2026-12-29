@@ -42,6 +42,13 @@
       "sourceType": "github",
       "skillPath": "skills/write-adr/SKILL.md",
       "computedHash": "6e9b3663542144584ad2909937760f5004503bbb89aa9bdfdf1c53326f5aef3f"
+    },
+    "write-plan": {
+      "source": "SystemFiles/skills",
+      "commit": "62d31dca8d8fb539c1f4981138d8d0de3230d8ae",
+      "sourceType": "github",
+      "skillPath": "skills/write-plan/SKILL.md",
+      "computedHash": "f132620fe73a449717cfefc518da1e2aac62d4539d8e962ad925f4ac23d6cf00"
     }
   }
 }
